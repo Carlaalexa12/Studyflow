@@ -1,0 +1,13 @@
+:root {
+  --primary-bg: #2D2A4A;
+  --accent: #7D78B3;
+  --card-bg: #E5E3F1;
+  --text: #3F3D56;
+  --white: #FFFFFF;
+}
+body {
+  background-color: var(--primary-bg);
+  color: var(--white);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
